@@ -1,10 +1,10 @@
-# viraj mishra
+# Viraj Mishra
 
-cs + math @ Penn State, Schreyer Honors College. 4.0 GPA, graduating December 2026. building out of New York.
+CS + Math @ Penn State, Schreyer Honors College. Graduating December 2026.
 
-ICPC team @ Penn State. PennApps winner (85+ teams). HackPSU winner. UKMT Senior Math Challenge gold (top 6% nationwide). researching LLM agent security and RAG for political science codebook annotation.
+ICPC team @ Penn State. PennApps winner. HackPSU winner. Currently researching LLM agent security and RAG for political science codebook annotation.
 
-**open to work**: fall 2026 internships and full time roles starting January 2027. open to relocating, on F-1 with CPT/OPT for now.
+**open to work**: full time roles starting January 2027. open to relocating, on F-1 with CPT/OPT for now.
 
 interested to work anywhere where the work is hard and shipped fast.
 
@@ -72,7 +72,7 @@ dixon-coles poisson model, fit on 13,779 matches. predictions locked to git befo
 *Dr. Qunhua Li & Dr. Cassandra Tai*
 - Example-RAG classifies political text by policy using retrieved labeled examples; no training needed
 - beats Halterman & Keith LoRA (F1 0.58 vs. 0.547), zero training; found 28% scoring error in their benchmark
-- co-authoring paper on Example-RAG with Dr. Li & Dr. Tai; submitted to AISI 2027
+- co-authoring paper on Example-RAG with Dr. Li & Dr. Tai
 
 *Dr. Suman Saha — honors thesis*
 - benchmarking prompt injection attacks on LLM agents using InjecAgent across 17 attack tools and 197 test cases
@@ -102,7 +102,7 @@ the course projects live in private repos, but ask me about any of these:
 
 working on research and answering my email.
 
-if you're hiring interns for fall 2026 or new grads for jan 2027 fastest way to reach me is [viraj.mishra.81@gmail.com](mailto:viraj.mishra.81@gmail.com). i reply within a day.
+if you're hiring new grads for jan 2027 fastest way to reach me is [viraj.mishra.81@gmail.com](mailto:viraj.mishra.81@gmail.com). i reply within a day.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VirajMishra1/VirajMishra1/output/github-snake-dark.svg" />
