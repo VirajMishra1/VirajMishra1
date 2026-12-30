@@ -1,10 +1,12 @@
 # Viraj Mishra
 
-MS CS @ Columbia University, machine learning track, through May 2028. BS Computer Science with honors and a math minor @ Penn State, Schreyer Honors College, 2026.
+mostly building AI agents, and figuring out how to stop them from doing things you never asked for.
 
-mostly building AI agents, and figuring out how to stop them from doing things you never asked for. ICPC team @ Penn State, PennApps winner, HackPSU winner.
-
-**looking for summer 2027 internships**: SWE, ML or research. [viraj.mishra.81@gmail.com](mailto:viraj.mishra.81@gmail.com) · [linkedin](https://www.linkedin.com/in/viraj-mishra/) · [x](https://x.com/virajm1shra)
+🎓 **MS Computer Science** @ Columbia University · machine learning track · 2028<br/>
+🎓 **BS Computer Science with honors**, math minor @ Penn State, Schreyer Honors College · 2026<br/>
+🏆 ICPC team @ Penn State · PennApps winner · HackPSU winner<br/>
+🔎 **looking for summer 2027 internships** in SWE, ML or research<br/>
+📫 [viraj.mishra.81@gmail.com](mailto:viraj.mishra.81@gmail.com) · [linkedin](https://www.linkedin.com/in/viraj-mishra/) · [x](https://x.com/virajm1shra)
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
@@ -19,16 +21,18 @@ mostly building AI agents, and figuring out how to stop them from doing things y
 
 ## research
 
-- 📄 **[Definitions, Label Names, or Demonstrations? Auditing What Governs LLM Annotation](https://arxiv.org/abs/2611.09457)** · with Dr. Qunhua Li and Dr. Cassandra Tai  
-  do LLMs annotating political text follow the codebook you give them? mostly no. they lean on label names and examples, and fine-tuning doesn't fix it.
-- 🛡️ **prompt injection detection through typed logical-form normalization** · honors thesis with Dr. Suman Saha
+🛡️ **[Evaluating the Value and Adaptive Limits of Typed Intent for Prompt-Injection Detection](https://github.com/VirajMishra1/fol-detector)**<br/>
+ICAART 2027, full paper · honors thesis with Dr. Suman Saha
+
+📄 **[Definitions, Label Names, or Demonstrations? Auditing What Governs LLM Annotation](https://arxiv.org/abs/2611.09457)**<br/>
+arXiv preprint · with Dr. Qunhua Li and Dr. Cassandra Tai
 
 ## projects
 
 | | |
 |:--|:--|
-| 🚪 **[bouncer](https://github.com/VirajMishra1/bouncer)** · [demo](https://www.youtube.com/watch?v=_WRaihoGq7w)<br/>intent firewall for AI agents, SteelHacks. Nemotron checks every tool call against what you actually asked for. stopped 164/164 held-out AgentDojo attacks that had beaten GPT-4o.<br/>[![](https://img.youtube.com/vi/_WRaihoGq7w/maxresdefault.jpg)](https://www.youtube.com/watch?v=_WRaihoGq7w) | 🚗 **[tirekick](https://github.com/Keshav-kh/tirekick)** · [demo](https://youtu.be/oZptKwqpeaw)<br/>WhatsApp agent that makes a used car seller prove the car is real on video, then haggles for you. Meta Global AI Developer Hackathon.<br/>[![](https://img.youtube.com/vi/oZptKwqpeaw/maxresdefault.jpg)](https://youtu.be/oZptKwqpeaw) |
 | 🧳 **[wander agent](https://github.com/VirajMishra1/wander-agent)** · [demo](https://www.youtube.com/watch?v=64jobUnvonw)<br/>MCP server that turns Claude into a travel agent with memory. 66 tools, zero API keys. `pip install wander-agent`<br/>[![](https://img.youtube.com/vi/64jobUnvonw/maxresdefault.jpg)](https://www.youtube.com/watch?v=64jobUnvonw) | 📦 **[loadout](https://github.com/VirajMishra1/loadout)** · [demo](https://www.youtube.com/watch?v=5NS5jcSlxm8)<br/>package manager for AI coding agents. hand off tasks and let Claude Code and Codex debate decisions. `npm install -g loadout-ai`<br/>[![](https://img.youtube.com/vi/5NS5jcSlxm8/maxresdefault.jpg)](https://www.youtube.com/watch?v=5NS5jcSlxm8) |
+| 🚪 **[bouncer](https://github.com/VirajMishra1/bouncer)** · [demo](https://www.youtube.com/watch?v=_WRaihoGq7w)<br/>intent firewall for AI agents, SteelHacks. Nemotron checks every tool call against what you actually asked for. stopped 164/164 held-out AgentDojo attacks that had beaten GPT-4o.<br/>[![](https://img.youtube.com/vi/_WRaihoGq7w/maxresdefault.jpg)](https://www.youtube.com/watch?v=_WRaihoGq7w) | 🚗 **[tirekick](https://github.com/Keshav-kh/tirekick)** · [demo](https://youtu.be/oZptKwqpeaw)<br/>WhatsApp agent that makes a used car seller prove the car is real on video, then haggles for you. Meta Global AI Developer Hackathon.<br/>[![](https://img.youtube.com/vi/oZptKwqpeaw/maxresdefault.jpg)](https://youtu.be/oZptKwqpeaw) |
 | 📈 **[polymath](https://github.com/VirajMishra1/polymath)** · [live](https://polymath-app.vercel.app) · [demo](https://www.youtube.com/watch?v=T-n8cFkGHG8)<br/>Bloomberg terminal for prediction markets, CMU TartanHacks. live orderbooks, arbitrage scanner, Monte Carlo sims.<br/>[![](https://img.youtube.com/vi/T-n8cFkGHG8/maxresdefault.jpg)](https://www.youtube.com/watch?v=T-n8cFkGHG8) | 🩺 **[medtrace](https://github.com/VirajMishra1/medtrace)** · [demo](https://www.youtube.com/watch?v=mpyxWMoXNaY)<br/>clinical decision support over 15,000 PMC-Patients records. hybrid BM25 + FAISS retrieval, all local. Palantir build challenge.<br/>[![](https://img.youtube.com/vi/mpyxWMoXNaY/maxresdefault.jpg)](https://www.youtube.com/watch?v=mpyxWMoXNaY) |
 | 🦖 **[dino trainer](https://github.com/VirajMishra1/dino-trainer)** · [demo](https://www.youtube.com/watch?v=0RpNmCirIds)<br/>double DQN agent for Chrome dino. avg score 167.95, which is better than me.<br/>[![](https://img.youtube.com/vi/0RpNmCirIds/maxresdefault.jpg)](https://www.youtube.com/watch?v=0RpNmCirIds) | 🎳 **[jarvis air bowl](https://github.com/VirajMishra1/jarvis-air-bowl)** · [live](https://jarvis-air-bowl.vercel.app) · [demo](https://www.youtube.com/watch?v=xeUoS212eHg)<br/>bowling you play by swinging your arm at your webcam. MediaPipe tracking, Cannon.js physics.<br/>[![](https://img.youtube.com/vi/xeUoS212eHg/maxresdefault.jpg)](https://www.youtube.com/watch?v=xeUoS212eHg) |
 | 🟩 **[wordle signal](https://github.com/VirajMishra1/wordle-signal)** · [demo](https://www.youtube.com/watch?v=a7zE7LfTx3Y)<br/>Chrome extension that solves Wordle, and 16-board Sedecordle, with Shannon entropy.<br/>[![](https://img.youtube.com/vi/a7zE7LfTx3Y/maxresdefault.jpg)](https://www.youtube.com/watch?v=a7zE7LfTx3Y) | 🚨 **[crisgo](https://github.com/VirajMishra1/CrisGo)** · [demo](https://www.youtube.com/watch?v=-fHZ1wooQf8)<br/>crisis navigation that routes you around danger, Columbia hackathon. Dijkstra with penalty zones, AR camera nav.<br/>[![](https://img.youtube.com/vi/-fHZ1wooQf8/maxresdefault.jpg)](https://www.youtube.com/watch?v=-fHZ1wooQf8) |
