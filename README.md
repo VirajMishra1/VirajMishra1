@@ -1,11 +1,10 @@
 # Viraj Mishra
 
-mostly building AI agents, and figuring out how to stop them from doing things you never asked for.
+mostly solving problems and building AI agents, and figuring out how to stop them from doing things you never asked for.
 
-🎓 **MS Computer Science** @ Columbia University · machine learning track · 2028<br/>
-🎓 **BS Computer Science with honors**, math minor @ Penn State, Schreyer Honors College · 2026<br/>
-🏆 ICPC team @ Penn State · PennApps winner · HackPSU winner<br/>
-🔎 **looking for summer 2027 internships** in SWE, ML or research<br/>
+🎓 **Columbia University** · M.S. Computer Science · expected May 2028<br/>
+🎓 **Pennsylvania State University, Schreyer Honors College** · B.S. Computer Science, Minor in Mathematics · Dec 2026<br/>
+🔎 **looking for summer 2027 internships** in the USA<br/>
 📫 [viraj.mishra.81@gmail.com](mailto:viraj.mishra.81@gmail.com) · [linkedin](https://www.linkedin.com/in/viraj-mishra/) · [x](https://x.com/virajm1shra)
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -31,7 +30,7 @@ arXiv preprint · with Dr. Qunhua Li and Dr. Cassandra Tai
 
 | | |
 |:--|:--|
-| 🧳 **[wander agent](https://github.com/VirajMishra1/wander-agent)** · [demo](https://www.youtube.com/watch?v=64jobUnvonw)<br/>MCP server that turns Claude into a travel agent with memory. 66 tools, zero API keys. `pip install wander-agent`<br/>[![](https://img.youtube.com/vi/64jobUnvonw/maxresdefault.jpg)](https://www.youtube.com/watch?v=64jobUnvonw) | 📦 **[loadout](https://github.com/VirajMishra1/loadout)** · [demo](https://www.youtube.com/watch?v=5NS5jcSlxm8)<br/>package manager for AI coding agents. hand off tasks and let Claude Code and Codex debate decisions. `npm install -g loadout-ai`<br/>[![](https://img.youtube.com/vi/5NS5jcSlxm8/maxresdefault.jpg)](https://www.youtube.com/watch?v=5NS5jcSlxm8) |
+| 🧳 **[wander agent](https://github.com/VirajMishra1/wander-agent)** · [demo](https://www.youtube.com/watch?v=64jobUnvonw)<br/>MCP server that turns Claude into a travel agent with memory. 75 tools, zero API keys. `pip install wander-agent`<br/>[![](https://img.youtube.com/vi/64jobUnvonw/maxresdefault.jpg)](https://www.youtube.com/watch?v=64jobUnvonw) | 📦 **[loadout](https://github.com/VirajMishra1/loadout)** · [demo](https://www.youtube.com/watch?v=5NS5jcSlxm8)<br/>package manager for AI coding agents. hand off tasks and let Claude Code and Codex debate decisions. `npm install -g loadout-ai`<br/>[![](https://img.youtube.com/vi/5NS5jcSlxm8/maxresdefault.jpg)](https://www.youtube.com/watch?v=5NS5jcSlxm8) |
 | 🚪 **[bouncer](https://github.com/VirajMishra1/bouncer)** · [demo](https://www.youtube.com/watch?v=_WRaihoGq7w)<br/>intent firewall for AI agents, SteelHacks. Nemotron checks every tool call against what you actually asked for. stopped 164/164 held-out AgentDojo attacks that had beaten GPT-4o.<br/>[![](https://img.youtube.com/vi/_WRaihoGq7w/maxresdefault.jpg)](https://www.youtube.com/watch?v=_WRaihoGq7w) | 🚗 **[tirekick](https://github.com/Keshav-kh/tirekick)** · [demo](https://youtu.be/oZptKwqpeaw)<br/>WhatsApp agent that makes a used car seller prove the car is real on video, then haggles for you. Meta Global AI Developer Hackathon.<br/>[![](https://img.youtube.com/vi/oZptKwqpeaw/maxresdefault.jpg)](https://youtu.be/oZptKwqpeaw) |
 | 📈 **[polymath](https://github.com/VirajMishra1/polymath)** · [live](https://polymath-app.vercel.app) · [demo](https://www.youtube.com/watch?v=T-n8cFkGHG8)<br/>Bloomberg terminal for prediction markets, CMU TartanHacks. live orderbooks, arbitrage scanner, Monte Carlo sims.<br/>[![](https://img.youtube.com/vi/T-n8cFkGHG8/maxresdefault.jpg)](https://www.youtube.com/watch?v=T-n8cFkGHG8) | 🩺 **[medtrace](https://github.com/VirajMishra1/medtrace)** · [demo](https://www.youtube.com/watch?v=mpyxWMoXNaY)<br/>clinical decision support over 15,000 PMC-Patients records. hybrid BM25 + FAISS retrieval, all local. Palantir build challenge.<br/>[![](https://img.youtube.com/vi/mpyxWMoXNaY/maxresdefault.jpg)](https://www.youtube.com/watch?v=mpyxWMoXNaY) |
 | 🦖 **[dino trainer](https://github.com/VirajMishra1/dino-trainer)** · [demo](https://www.youtube.com/watch?v=0RpNmCirIds)<br/>double DQN agent for Chrome dino. avg score 167.95, which is better than me.<br/>[![](https://img.youtube.com/vi/0RpNmCirIds/maxresdefault.jpg)](https://www.youtube.com/watch?v=0RpNmCirIds) | 🎳 **[jarvis air bowl](https://github.com/VirajMishra1/jarvis-air-bowl)** · [live](https://jarvis-air-bowl.vercel.app) · [demo](https://www.youtube.com/watch?v=xeUoS212eHg)<br/>bowling you play by swinging your arm at your webcam. MediaPipe tracking, Cannon.js physics.<br/>[![](https://img.youtube.com/vi/xeUoS212eHg/maxresdefault.jpg)](https://www.youtube.com/watch?v=xeUoS212eHg) |
@@ -47,6 +46,10 @@ merged into [Node.js](https://github.com/nodejs/node/pull/65763), [VS Code](http
 
 - 💼 **SIG Group** · software and AI engineer intern, summer 2025. a React + Flask scheduler that took planning from 3 hours to 30 minutes, a RAG pipeline over internal docs for 130 engineers, and a YOLOv8 defect detector at 84% precision on 100 samples.
 - 🏫 **Penn State** · TA for CMPEN 270, digital logic, 2025 to 2026. labs for 380+ students.
+
+## awards
+
+🏆 PennApps XXVI winner, 2025 · HackPSU winner, 2024 · Penn State ICPC team, 2025 · Magna Cum Laude, 2026
 
 fastest way to reach me is [viraj.mishra.81@gmail.com](mailto:viraj.mishra.81@gmail.com). i reply within a day.
 
