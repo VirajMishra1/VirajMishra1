@@ -1,11 +1,13 @@
 # Viraj Mishra
 
-mostly solving problems and building AI agents, and figuring out how to stop them from doing things you never asked for.
+i like solving hard problems. lately that means building AI agents, and stopping them from doing things you never asked for.
 
-🎓 **Columbia University** · M.S. Computer Science · expected May 2028<br/>
-🎓 **Pennsylvania State University, Schreyer Honors College** · B.S. Computer Science, Minor in Mathematics · Dec 2026<br/>
-🔎 **looking for summer 2027 internships** in the USA<br/>
-📫 [viraj.mishra.81@gmail.com](mailto:viraj.mishra.81@gmail.com) · [linkedin](https://www.linkedin.com/in/viraj-mishra/) · [x](https://x.com/virajm1shra)
+**open to work**: summer 2027 internships.
+
+**Columbia University** · M.S. Computer Science · expected May 2028<br/>
+**Pennsylvania State University, Schreyer Honors College** · B.S. Computer Science, Minor in Mathematics · Dec 2026
+
+[viraj.mishra.81@gmail.com](mailto:viraj.mishra.81@gmail.com) · [linkedin](https://www.linkedin.com/in/viraj-mishra/) · [x](https://x.com/virajm1shra)
 
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=black)
@@ -20,10 +22,10 @@ mostly solving problems and building AI agents, and figuring out how to stop the
 
 ## research
 
-🛡️ **[Evaluating the Value and Adaptive Limits of Typed Intent for Prompt-Injection Detection](https://github.com/VirajMishra1/fol-detector)**<br/>
-ICAART 2027, full paper · honors thesis with Dr. Suman Saha
+**[Evaluating the Value and Adaptive Limits of Typed Intent for Prompt-Injection Detection](https://github.com/VirajMishra1/fol-detector)**<br/>
+ICAART 2027, full paper, oral · honors thesis with Dr. Suman Saha
 
-📄 **[Definitions, Label Names, or Demonstrations? Auditing What Governs LLM Annotation](https://arxiv.org/abs/2611.09457)**<br/>
+**[Definitions, Label Names, or Demonstrations? Auditing What Governs LLM Annotation](https://arxiv.org/abs/2611.09457)**<br/>
 arXiv preprint · with Dr. Qunhua Li and Dr. Cassandra Tai
 
 ## projects
@@ -44,12 +46,12 @@ merged into [Node.js](https://github.com/nodejs/node/pull/65763), [VS Code](http
 
 ## experience
 
-- 💼 **SIG Group** · software and AI engineer intern, summer 2025. a React + Flask scheduler that took planning from 3 hours to 30 minutes, a RAG pipeline over internal docs for 130 engineers, and a YOLOv8 defect detector at 84% precision on 100 samples.
-- 🏫 **Penn State** · TA for CMPEN 270, digital logic, 2025 to 2026. labs for 380+ students.
+- **SIG Group** · software and AI engineer intern, summer 2025. a React + Flask scheduler that took planning from 3 hours to 30 minutes, a RAG pipeline over internal docs for 130 engineers, and a YOLOv8 defect detector at 84% precision on 100 samples.
+- **Penn State** · TA for CMPEN 270, digital logic, 2025 to 2026. labs for 380+ students.
 
 ## awards
 
-🏆 PennApps XXVI winner, 2025 · HackPSU winner, 2024 · Penn State ICPC team, 2025 · Magna Cum Laude, 2026
+PennApps XXVI winner, 2025 · HackPSU winner, 2024 · Penn State ICPC team, 2025 · Magna Cum Laude, 2026
 
 fastest way to reach me is [viraj.mishra.81@gmail.com](mailto:viraj.mishra.81@gmail.com). i reply within a day.
 
