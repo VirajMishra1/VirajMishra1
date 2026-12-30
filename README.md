@@ -20,7 +20,7 @@ i like solving hard problems. lately that means building AI agents, and stopping
 ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-## research
+## published research
 
 **[Definitions, Label Names, or Demonstrations? Auditing What Governs LLM Annotation](https://arxiv.org/abs/2611.09457)**<br/>
 arXiv preprint · with Dr. Qunhua Li and Dr. Cassandra Tai
