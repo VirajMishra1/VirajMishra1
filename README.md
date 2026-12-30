@@ -25,7 +25,7 @@ i like solving hard problems. lately that means building AI agents, and stopping
 **[Definitions, Label Names, or Demonstrations? Auditing What Governs LLM Annotation](https://arxiv.org/abs/2611.09457)**<br/>
 arXiv preprint · with Dr. Qunhua Li and Dr. Cassandra Tai
 
-**[Evaluating the Value and Adaptive Limits of Typed Intent for Prompt-Injection Detection](https://github.com/VirajMishra1/fol-detector)**<br/>
+**[Evaluating the Value and Adaptive Limits of Typed Intent for Prompt-Injection Detection](https://github.com/VirajMishra1/fol-detector/blob/main/docs/paper/v2main.pdf)**<br/>
 ICAART 2027, full paper, oral · honors thesis with Dr. Suman Saha
 
 ## projects
