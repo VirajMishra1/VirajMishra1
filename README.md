@@ -51,7 +51,7 @@ merged into [Node.js](https://github.com/nodejs/node/pull/65763), [VS Code](http
 
 ## awards
 
-PennApps XXVI winner, 2025 · HackPSU winner, 2024 · Penn State ICPC team, 2025 · Magna Cum Laude, 2026
+PennApps XXVI winner, 2025 · HackPSU winner, 2024 · Penn State ICPC team, 2025
 
 fastest way to reach me is [viraj.mishra.81@gmail.com](mailto:viraj.mishra.81@gmail.com). i reply within a day.
 
